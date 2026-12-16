@@ -4,7 +4,9 @@
 **Manager évaluateur (selon rattachement) :** ______________________
 **Poste / pôle :** ______________________
 **Date :** ______________________
+**Date d'embauche :** ______________________ — poste depuis le : ____________
 **Période évaluée :** saison 20____ / 20____ — contrat : ☐ CDI ☐ CDD ☐ alternance ☐ prestation
+**Date du précédent entretien annuel :** ____ / ____ / ______
 
 **Champ :** salariés du club (entraîneurs, préparateur physique, recruteur, commerciaux, communication, alternante administrative, directeurs sportif et centre de formation). Les bénévoles n'entrent pas dans ce cadre : un entretien de reconnaissance annuel distinct peut être mené, hors logique d'évaluation.
 
@@ -13,29 +15,46 @@
 ## 1. Ouverture (5 min)
 
 - Rappel du cadre : échange bilatéral de fin de saison, pas une sanction ; distinct de l'entretien de parcours professionnel.
-- Ordre du jour : bilan de saison, compétences, objectifs de la saison suivante, formation, conditions d'exercice, et si applicable rémunération.
+- Ordre du jour : bien-être & QVCT, bilan de saison, compétences, objectifs de la saison suivante, formation, conditions d'exercice et charge de travail, et si applicable rémunération.
 - Règle du jeu : faits et résultats, écoute active (70 % écoute / 30 % cadrage), pas de jugement de personne.
 
-## 2. Bilan de la saison écoulée (20-25 min)
+## 2. Bien-être & QVCT (5 min)
 
-### 2.1 Réalisations et résultats
+Sur une échelle de 1 à 10 (10 étant le plus positif) :
 
-| Objectif fixé en début de saison | Résultat obtenu | Atteint ? (Oui / Partiel / Non) | Commentaire factuel |
-|---|---|---|---|
-| | | | |
-| | | | |
+| Question | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Comment vous sentez-vous dans votre travail ? | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Le poste que vous occupez vous plaît-il ? | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Les relations avec les autres membres de votre équipe sont-elles bonnes ? | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 
-**3 à 5 réussites clés (chiffrées si possible)** — indicateurs selon le poste :
+**Commentaires :** ______________________________________________________________________
 
+## 3. Bilan de la saison écoulée (20-25 min)
+
+### 3.1 Réalisations et faits marquants
+
+| Réalisations (parmi les plus représentatives) | Réussites / satisfactions rencontrées | Difficultés rencontrées |
+|---|---|---|
+| | | |
+| | | |
+
+**Indicateurs selon le poste :**
 - **Sportif** : résultats sportifs, progrès collectif, nombre de joueurs formés/intégrés, double projet scolaire des jeunes (centre de formation)
 - **Recruteur** : rapports de recrutement, essais conclus, jokers médicaux amenés, réseau animé
 - **Commercial / communication** : sponsors et partenariats signés, recettes, audience et engagement réseaux
 - **Administratif** : dossiers sociaux et accidents menés à terme (avec le DAF / le SG), relances, justificatifs
 
-______________________________________________________________________
+### 3.2 Évaluation des objectifs de la saison écoulée
+
+Échelle d'évaluation : **dépassé / atteint / partiellement atteint / non réalisé**
+
+| Objectifs | Niveau de réalisation | Moyens (prévus & attribués) | Commentaires (collaborateur) | Commentaires (manager) |
+|---|---|---|---|---|
+| | | | | |
+| | | | | |
 
 **Difficultés et points de friction :**
-
 - Contexte / obstacle : ________________________________________________
 - Ce qui a été tenté : _________________________________________________
 - Piste concrète d'amélioration : ______________________________________
@@ -44,50 +63,77 @@ ______________________________________________________________________
 
 **☐ Période marquée par une absence longue (arrêt maladie / accident)** — préciser la période et son incidence sur les objectifs évalués : ______________________________
 
-### 2.2 Constats partagés
+### 3.3 Constats partagés
 
 - Vision du salarié sur sa saison : ______________________________________
 - Vision du manager (faits, exemples datés) : ____________________________
 - Points d'accord : _____________________________________________________
 - Points de désaccord (consignés tels quels) : ___________________________
 
-## 3. Évaluation des compétences (15 min)
+## 4. Évaluation des compétences (15 min)
 
 Cotation : 1 à 4 (voir **annexe — guide de cotation**).
 
-| Compétence | Niveau (1-4) | Exemple concret à l'appui |
-|---|---|---|
-| Compétences métier (technique, sportive ou administrative selon le poste) | | |
-| Coordination interne (président, SG, trésorier, DAF, directeurs, commission sociale) | | |
-| Relation aux licenciés, familles, écoles, collectivités, sponsors | | |
-| Organisation / gestion des priorités en saison (rythme matchs, déplacements) | | |
-| Respect des règles du club, de l'agrément et de la conformité fédérale | | |
+- Que réussissez-vous le mieux dans votre poste actuel ? ______________________________
+- Quels sont vos points d'amélioration ou compétences à acquérir ? ______________________________
+
+| Compétence | Niveau (1-4) | Exemple concret | Actions à mener |
+|---|---|---|---|
+| Compétences métier (technique, sportive ou administrative selon le poste) | | | |
+| Coordination interne (président, SG, trésorier, DAF, directeurs, commission sociale) | | | |
+| Relation aux licenciés, familles, écoles, collectivités, sponsors | | | |
+| Organisation / gestion des priorités en saison (rythme matchs, déplacements) | | | |
+| Respect des règles du club, de l'agrément et de la conformité fédérale | | | |
+
+**Avez-vous des compétences non utilisées susceptibles d'être mises à profit dans votre vie professionnelle au club ?** ______________________________
 
 **Synthèse** — forces : ____________________ axes de progrès : ____________________
 
-## 4. Objectifs de la saison suivante (15 min)
+## 5. Objectifs de la saison suivante (15 min)
 
 Formulation SMART : spécifique, mesurable, atteignable, réaliste, temporellement défini.
 
-| Objectif | Indicateur de réussite | Échéance | Moyens mis à disposition |
+| Objectif | Indicateur de réussite | Échéance / délais | Moyens mis à disposition |
 |---|---|---|---|
 | | | | |
 | | | | |
 
-## 5. Formation et évolution (10 min)
+## 6. Formation et évolution (10 min)
 
-- Formation(s) utile(s) au poste (ex. diplômes d'éducateur, santé, sécurité, outils fédéraux type Oval-e) : ______________________
+**Formations suivies durant la saison écoulée :**
+
+| Intitulé | Durée | Objectifs de la formation | A répondu aux attentes ? | Mise en pratique ? |
+|---|---|---|---|---|
+| | | | | |
+
+**Formations souhaitées pour la saison suivante :**
+
+| | Objectifs visés |
+|---|---|
+| Par le salarié | |
+| Par le manager | |
+
+- Formations utiles au poste (ex. diplômes d'éducateur, santé, sécurité, outils fédéraux type Oval-e) : ______________________
 - Projet d'évolution ou de formation qualifiante : à traiter en entretien de parcours professionnel, pas ici
 - Aménagements souhaités (périmètre, matériel, horaires en période de matchs) : ______________________
 
-## 6. Conditions d'exercice et rémunération (le cas échéant)
+## 7. Conditions d'exercice, charge de travail et rémunération (le cas échéant)
 
-Rappel du cadre : budget voté, période d'augmentations, règles du bureau ; les décisions de rémunération relèvent du bureau (le manager formule un avis).
+- Remarques / suggestions sur les conditions d'activité (environnement de travail, communication interne) : ______________________
+- **Charge de travail** : adéquation avec le nombre de jours travaillés, variabilité de l'activité en saison, dépassements ponctuels : ______________________
+- **Articulation vie professionnelle / vie personnelle** (conciliation, déconnexion, déplacements) : ______________________
+
+Rappel du cadre rémunération : budget voté, période d'augmentations, règles du bureau ; les décisions de rémunération relèvent du bureau (le manager formule un avis).
 
 - Demande du salarié : ______________________
 - Réponse / cadre décisionnel : ______________________
 
-## 7. Clôture et plan de suivi (5 min)
+## 8. Clôture, synthèse et plan de suivi (5 min)
+
+| Commentaires du manager | Commentaires du collaborateur |
+|---|---|
+| Sur les possibilités d'évolution du salarié : | |
+| Sur le déroulement de l'entretien : | |
 
 - Synthèse des décisions et engagements : ______________________
 - **Point d'étape de mi-saison** : mini-entretien dédié (format réduit de la présente trame, ~30 min), prévu le : ____ / ____ / ______
